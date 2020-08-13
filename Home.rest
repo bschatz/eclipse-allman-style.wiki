@@ -1,0 +1,17 @@
+.. DANGER::
+   Beware killer rabbits!
+
+.. TIP::
+   A cool tip
+
+
+.. NOTE:: 
+   A note
+
+
+
+.. IMPORTANT:: 
+   This is important
+
+.. important:: 
+   This is important
